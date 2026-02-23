@@ -1,0 +1,16 @@
+# Web Framework & CORS
+Flask>=3.0.0
+Flask-Cors>=4.0.0
+
+# API & Environment
+openai>=1.10.0
+python-dotenv>=1.1.0
+
+# Data Processing
+pandas>=2.1.0
+pyarrow>=14.0.0
+
+# AI, Embeddings & Vector Math
+numpy>=1.26.0
+scikit-learn>=1.3.0
+sentence-transformers>=2.3.0

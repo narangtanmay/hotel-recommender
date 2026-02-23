@@ -1,0 +1,15 @@
+.results-container {
+	position: absolute;
+	top: 175%;
+	left: 50%;
+	width: 80%;
+}
+
+.result-outer {
+	transform: translateX(-50%);
+	border-radius: 15px;
+	box-shadow: #32325d40 0px 2px 5px -1px, #0000004d 0px 1px 3px -1px;
+	width: 100%;
+	padding: 20px;
+	margin-bottom: 30px;
+}
